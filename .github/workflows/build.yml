@@ -7,6 +7,7 @@ jobs:
       - uses: actions/checkout@v4
       - run: unzip aibuddy-source.zip
       - run: sed -i 's/build.31/build.4/' aibuddy/gradle.properties
+      - run: sed -i 's/net.fabricmc.fabric.api.entity.event.v1.FabricDefaultAttributeRegistry/net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry/' aibuddy/src/main/java/com/aibuddy/AiBuddy.java
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
