@@ -6,6 +6,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: unzip aibuddy-source.zip
+      - run: sed -i 's/build.31/build.4/' aibuddy/gradle.properties
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
